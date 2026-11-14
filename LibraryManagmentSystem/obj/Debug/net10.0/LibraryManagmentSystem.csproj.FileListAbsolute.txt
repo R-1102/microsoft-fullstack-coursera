@@ -1,0 +1,14 @@
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/bin/Debug/net10.0/LibraryManagmentSystem
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/bin/Debug/net10.0/LibraryManagmentSystem.deps.json
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/bin/Debug/net10.0/LibraryManagmentSystem.runtimeconfig.json
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/bin/Debug/net10.0/LibraryManagmentSystem.dll
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/bin/Debug/net10.0/LibraryManagmentSystem.pdb
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/obj/Debug/net10.0/LibraryManagmentSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/obj/Debug/net10.0/LibraryManagmentSystem.AssemblyInfoInputs.cache
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/obj/Debug/net10.0/LibraryManagmentSystem.AssemblyInfo.cs
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/obj/Debug/net10.0/LibraryManagmentSystem.csproj.CoreCompileInputs.cache
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/obj/Debug/net10.0/LibraryManagmentSystem.dll
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/obj/Debug/net10.0/refint/LibraryManagmentSystem.dll
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/obj/Debug/net10.0/LibraryManagmentSystem.pdb
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/obj/Debug/net10.0/LibraryManagmentSystem.genruntimeconfig.cache
+/Users/renad/Developer/CorseraSecondProject/LibraryManagmentSystem/obj/Debug/net10.0/ref/LibraryManagmentSystem.dll
