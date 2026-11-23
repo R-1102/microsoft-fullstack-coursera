@@ -1,0 +1,223 @@
+/* 1. Basic page styling */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #243247;
+  background-color: #f3f6fa;
+}
+
+header, footer {
+  text-align: center;
+  background-color: #1e3555;
+  color: white;
+  padding: 24px;
+}
+
+header h1 {
+  margin-bottom: 0;
+}
+
+header p {
+  margin-top: 5px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* 2. Sections */
+section {
+  max-width: 950px;
+  margin: 20px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #1e3555;
+}
+
+/* 3. Project cards */
+.project-list {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.project {
+  flex: 1 1 250px;
+  border: 1px solid #d0d8e2;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.project[hidden] {
+  display: none;
+}
+
+.project h3 {
+  margin-top: 0;
+}
+
+figure {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #48586d;
+}
+
+/* 4. Skills and form */
+#skills li::before {
+  content: "✓ ";
+  color: #276749;
+}
+
+#skills ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #8896a8;
+  border-radius: 4px;
+  font: inherit;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 8px 4px 0 0;
+  border: 0;
+  border-radius: 4px;
+  background-color: #1e497a;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+}
+
+button:hover {
+  background-color: #123354;
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid #d37b00;
+  outline-offset: 2px;
+}
+
+.filter-btn[aria-pressed="true"] {
+  background-color: #276749;
+}
+
+.preview-btn {
+  background: none;
+  padding: 0;
+}
+
+.preview-btn:hover {
+  background: none;
+}
+
+#form-message {
+  font-weight: bold;
+}
+
+#image-dialog {
+  width: min(600px, 90%);
+  border: 0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+#image-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+#image-dialog img {
+  display: block;
+  margin-top: 12px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -10000px;
+}
+
+.skip-link:focus {
+  left: 12px;
+  top: 12px;
+  background: white;
+  padding: 10px;
+  z-index: 10;
+}
+
+#menu-button {
+  display: none;
+}
+
+/* 5. Responsive design for phone screens */
+@media (max-width: 768px) {
+  section {
+    margin: 12px;
+    padding: 18px;
+  }
+
+  #menu-button {
+    display: inline-block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  .project-list {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
