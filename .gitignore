@@ -1,0 +1,18 @@
+# .NET build output
+bin/
+obj/
+*.csproj.user
+*.suo
+.vs/
+.idea/
+
+# Web dependencies and build output
+node_modules/
+.angular/
+dist/
+
+# Local files and secrets
+.DS_Store
+.env
+.env.*
+!.env.example
